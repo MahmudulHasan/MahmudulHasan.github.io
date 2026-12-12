@@ -13,6 +13,12 @@ test('has the right title and hero', async ({ page }) => {
   await expect(page.getByText('12+ years')).toBeVisible();
 });
 
+test('shows the CSM and CSPO certifications', async ({ page }) => {
+  const certs = page.getByTestId('certs');
+  await expect(certs).toContainText('Certified ScrumMaster (CSM)');
+  await expect(certs).toContainText('Certified Scrum Product Owner (CSPO)');
+});
+
 test('every section exists', async ({ page }) => {
   for (const id of sections) {
     await expect(page.locator(`section#${id}`)).toHaveCount(1);
@@ -31,7 +37,7 @@ test('nav links scroll to their sections', async ({ page, isMobile }) => {
 test('shows all GitHub projects with valid links', async ({ page }) => {
   const grid = page.getByTestId('projects');
   await expect(grid.locator('.project')).toHaveCount(7);
-  for (const name of ['LaughterMaster', 'EcommercePlaywright', 'webdriverio-typescript-project', 'PostmanReports', 'Leetcode-problems', 'Geeks4Geeks']) {
+  for (const name of ['LaughterMaster', 'EcommercePlaywright', 'webdriverio-typescript-project', 'k6-performance-test-laughtermaster', 'Leetcode-problems', 'Geeks4Geeks']) {
     const link = grid.locator(`a[href="https://github.com/MahmudulHasan/${name}"]`);
     await expect(link).toHaveCount(1);
     await expect(link).toHaveAttribute('rel', /noopener/);

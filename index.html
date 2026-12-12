@@ -98,7 +98,9 @@
           </div>
           <div class="card">
             <h3>Certifications</h3>
-            <ul class="cert-list">
+            <ul class="cert-list" data-testid="certs">
+              <li>Certified ScrumMaster (CSM) <span class="muted">· Scrum Alliance</span></li>
+              <li>Certified Scrum Product Owner (CSPO) <span class="muted">· Scrum Alliance</span></li>
               <li>Playwright with TypeScript <span class="muted">· Udemy</span></li>
               <li>Selenium WebDriver with Java <span class="muted">· Test Automation University</span></li>
               <li>API Testing with Postman &amp; REST Assured <span class="muted">· Udemy</span></li>
@@ -169,11 +171,11 @@
           <p>End-to-end BDD framework with page objects, data-driven and parallel runs, tag-based regression suites, encrypted test credentials and Cucumber HTML reports, all run in GitHub Actions.</p>
           <ul class="tags small"><li>WebdriverIO</li><li>TypeScript</li><li>Cucumber</li><li>GitHub Actions</li></ul>
         </a>
-        <a class="card project reveal" href="https://github.com/MahmudulHasan/PostmanReports" target="_blank" rel="noopener">
+        <a class="card project reveal" href="https://github.com/MahmudulHasan/k6-performance-test-laughtermaster" target="_blank" rel="noopener">
           <div class="project-top"><span class="folder" aria-hidden="true">{ }</span><span class="ext" aria-hidden="true">↗</span></div>
-          <h3>PostmanReports</h3>
-          <p>Automated API collection run with Newman, publishing HTML reports through a GitHub Actions pipeline.</p>
-          <ul class="tags small"><li>Postman</li><li>Newman</li><li>JavaScript</li><li>GitHub Actions</li></ul>
+          <h3>k6 Performance Tests</h3>
+          <p>Performance tests for LaughterMaster's API: smoke, load, stress, spike, soak and breakpoint runs, with latency thresholds and Allure reports.</p>
+          <ul class="tags small"><li>k6</li><li>TypeScript</li><li>Allure</li><li>Performance</li></ul>
         </a>
         <a class="card project reveal" href="https://github.com/MahmudulHasan/Leetcode-problems" target="_blank" rel="noopener">
           <div class="project-top"><span class="folder" aria-hidden="true">{ }</span><span class="ext" aria-hidden="true">↗</span></div>
@@ -279,10 +281,11 @@
         <div class="reveal">
           <div class="term" aria-hidden="true">
             <div class="term-bar"><i></i><i></i><i></i><span class="mono">npx playwright test</span></div>
-            <pre class="mono"><code><span class="muted">Running 22 tests using 5 workers</span>
+            <pre class="mono"><code><span class="muted">Running 24 tests using 5 workers</span>
 <span class="muted">[desktop] + [mobile] › portfolio.spec.ts</span>
 
 <span class="ok">✓</span> has the right title and hero
+<span class="ok">✓</span> shows the CSM and CSPO certifications
 <span class="ok">✓</span> every section exists
 <span class="ok">✓</span> nav links scroll to their sections
 <span class="ok">✓</span> shows all GitHub projects with valid links
@@ -294,7 +297,7 @@
 <span class="ok">✓</span> no serious a11y violations (dark)
 <span class="ok">✓</span> no serious a11y violations (light)
 
-<span class="ok">22 passed</span> <span class="muted">(5.7s)</span>
+<span class="ok">24 passed</span> <span class="muted">(7.8s)</span>
 <span class="cursor">▍</span></code></pre>
           </div>
         </div>
